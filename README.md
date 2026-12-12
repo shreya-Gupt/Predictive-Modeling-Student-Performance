@@ -51,8 +51,7 @@ Feature importance is also analyzed to identify the factors that contribute to t
 ## 7. Files Included
 - `Experiment_3_Predictive_Modeling_Student_Performance.ipynb` – Google Colab notebook containing the complete Python implementation.
 - `student_performance_dataset.csv` – Generated student performance dataset.
-- `feature_importance.csv` – Feature importance values obtained from the trained model.
-- `screenshots/` – Screenshots of the program outputs and visualizations.
+- `feature_importance.csv` – Feature importance values obtained from the trained model.   
 
 ## 8. Result
 A Decision Tree Classification model was successfully developed to predict student performance. Its performance was evaluated using classification metrics, and feature importance was analyzed to understand the contribution of different student-related attributes.
